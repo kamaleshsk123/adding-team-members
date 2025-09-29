@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+message Driver {
+  optional string Driver_Name = 1;
+  optional string Driver_ID = 2;
+}
+
+message Device {
+  optional string Device_Model = 1;
+  string Device_Name = 2;
+}
+
